@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  }
+}
+
+@layer utilities {
+  .text-mono-primary   { color: #111111; }
+  .text-mono-secondary { color: #555555; }
+  .text-mono-muted     { color: #999999; }
+  .bg-mono-base        { background-color: #ffffff; }
+  .bg-mono-surface     { background-color: #f5f5f5; }
+  .bg-mono-dark        { background-color: #111111; }
+  .border-mono         { border-color: #e0e0e0; }
+}
